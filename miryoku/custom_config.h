@@ -87,8 +87,8 @@ U_NP,              U_NP,              &trans,            &trans,            &tra
 #define MIRYOKU_LAYER_ARPG \
 &kp SQT,           &kp COMMA,         &kp DOT,           &kp P,             &kp Y,             &kp F,             &kp G,             &kp C,             &kp R,             &kp L,             \
 &kp A,             &kp O,             &kp E,             &kp U,             &kp I,             &kp D,             &kp H,             &kp T,             &kp N,             &kp S,             \
-&kp LSHFT,         &arpg_esc,      &kp J,             &kp K,             &kp X,             &kp B,             &kp M,             &kp W,             &kp V,             &kp Z,             \
-U_NP,              U_NP,              &kp LALT,          &kp SPACE,         &kp S,             &kp RET,           &kp BSPC,          &to U_BASE,        U_NP,              U_NP
+&kp LSHFT,         &arpg_esc_Q,      &kp J,             &kp K,             &kp X,             &kp B,             &kp M,             &kp W,             &kp V,             &kp Z,             \
+U_NP,              U_NP,              &kp LALT,          &arpg_ctrl_SPC,    &kp TAB,           &kp RET,           &kp BSPC,          &to U_BASE,        U_NP,              U_NP
 
 
 #define MIRYOKU_LAYER_LIST \
