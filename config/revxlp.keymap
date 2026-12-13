@@ -5,13 +5,22 @@
 #include "../miryoku/mapping/42/corne.h"
 #include "../miryoku/miryoku.dtsi"
 
-// ARPG layer: Alt + Q sends Esc (Alt is dropped); Q alone is Q
+// ARPG layer mod-morphs. Name = arpg_<Alt behavior>_<default key>
 / {
   behaviors {
-    arpg_esc: arpg_esc {
+    // Q normally; Alt + Q sends Esc (Alt is dropped)
+    arpg_esc_Q: arpg_esc_Q {
       compatible = "zmk,behavior-mod-morph";
       #binding-cells = <0>;
       bindings = <&kp Q>, <&kp ESC>;
+      mods = <(MOD_LALT)>;
+    };
+
+    // Space normally; Alt + Space sends Ctrl (Alt is dropped)
+    arpg_ctrl_SPC: arpg_ctrl_SPC {
+      compatible = "zmk,behavior-mod-morph";
+      #binding-cells = <0>;
+      bindings = <&kp SPACE>, <&kp LCTRL>;
       mods = <(MOD_LALT)>;
     };
   };
