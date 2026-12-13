@@ -33,7 +33,7 @@ U_NP,              U_NP,              U_BTN3,            U_BTN1,            U_BT
 #define MIRYOKU_LAYER_FUN \
 &kp F12,           &kp F7,            &kp F8,            &kp F9,            &kp PSCRN,         &u_to_U_BASE,     &u_to_U_EXTRA,      &u_to_U_DOTA,      &u_to_U_TAP,       &u_to_U_HALO,            \
 &kp F11,           &kp F4,            &kp F5,            &kp F6,            &kp SLCK,          U_NA,              &kp LSHFT,         &kp LCTRL,         &kp LALT,          &kp LGUI,          \
-&kp F10,           &kp F1,            &kp F2,            &kp F3,            &kp PAUSE_BREAK,   U_NA,              &u_to_U_FUN,       &u_to_U_MEDIA,     &kp RALT,          &u_to_U_WOW,              \
+&kp F10,           &kp F1,            &kp F2,            &kp F3,            &kp PAUSE_BREAK,   &u_to_U_ARPG,      &u_to_U_FUN,       &u_to_U_MEDIA,     &kp RALT,          &u_to_U_WOW,              \
 U_NP,              U_NP,              &kp K_APP,         &kp SPACE,         &kp TAB,           U_NA,              U_NA,              U_NA,              U_NP,              U_NP
 
 // Dota game layer
@@ -83,6 +83,14 @@ U_NP,              U_NP,              &trans,            &mo U_WOWMOD2,     &tra
 U_NP,              U_NP,              &trans,            &trans,            &trans,            &trans,            &trans,            &trans,            U_NP,              U_NP
 
 
+// ARPG game layer (Path of Exile): like DOTA, but the left outer thumb is a plain Alt instead of a mod layer
+#define MIRYOKU_LAYER_ARPG \
+&kp SQT,           &kp COMMA,         &kp DOT,           &kp P,             &kp Y,             &kp F,             &kp G,             &kp C,             &kp R,             &kp L,             \
+&kp A,             &kp O,             &kp E,             &kp U,             &kp I,             &kp D,             &kp H,             &kp T,             &kp N,             &kp S,             \
+&kp LSHFT,         &arpg_esc,      &kp J,             &kp K,             &kp X,             &kp B,             &kp M,             &kp W,             &kp V,             &kp Z,             \
+U_NP,              U_NP,              &kp LALT,          &kp SPACE,         &kp S,             &kp RET,           &kp BSPC,          &to U_BASE,        U_NP,              U_NP
+
+
 #define MIRYOKU_LAYER_LIST \
 MIRYOKU_X(BASE,     "WIN") \
 MIRYOKU_X(EXTRA,    "MAC") \
@@ -101,7 +109,8 @@ MIRYOKU_X(HALO,     "HALO") \
 MIRYOKU_X(HALOMOD,  "HALOM") \
 MIRYOKU_X(WOW,      "WOW") \
 MIRYOKU_X(WOWMOD,   "WOWM") \
-MIRYOKU_X(WOWMOD2,  "WOWM2") 
+MIRYOKU_X(WOWMOD2,  "WOWM2") \
+MIRYOKU_X(ARPG,     "ARPG")
 
 #define MIRYOKU_LAYERMAPPING_BUTTX MIRYOKU_MAPPING
 #define MIRYOKU_LAYERMAPPING_DOTA MIRYOKU_MAPPING
@@ -111,6 +120,7 @@ MIRYOKU_X(WOWMOD2,  "WOWM2")
 #define MIRYOKU_LAYERMAPPING_WOW MIRYOKU_MAPPING
 #define MIRYOKU_LAYERMAPPING_WOWMOD MIRYOKU_MAPPING
 #define MIRYOKU_LAYERMAPPING_WOWMOD2 MIRYOKU_MAPPING
+#define MIRYOKU_LAYERMAPPING_ARPG MIRYOKU_MAPPING
 
 #define U_BASE   0
 #define U_EXTRA  1
@@ -130,3 +140,4 @@ MIRYOKU_X(WOWMOD2,  "WOWM2")
 #define U_WOW    15
 #define U_WOWMOD 16
 #define U_WOWMOD2 17
+#define U_ARPG   18
